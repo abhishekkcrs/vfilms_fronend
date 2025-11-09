@@ -24,3 +24,55 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Dot pattern background */
+.dot-pattern {
+  background-color: #FFF5F0;
+  background-image: radial-gradient(circle, #F8D7DA 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+  background-position: 0 0;
+}
+
+/* Slow rotation animation */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
+/* globals.css */
+body {
+  background-image: url('/images/bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* optional for parallax effect */
+}
+
+
+/* Decorative border for services page */
+.decorative-border {
+  position: relative;
+}
+
+.decorative-border::after {
+  content: '';
+  position: absolute;
+  bottom: -20px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: repeating-linear-gradient(
+    90deg,
+    #F4C2A1 0px,
+    #F4C2A1 10px,
+    transparent 10px,
+    transparent 20px
+  );
+}
